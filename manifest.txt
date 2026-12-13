@@ -1,0 +1,10 @@
+package_id=exe-faac8cd54529502a29dfe089d371ef77
+md5=faac8cd54529502a29dfe089d371ef77
+repo=liuzy88/shaiya.fun
+ref=main
+file_name=shaiya_setup_v5.exe
+total_size=1036836678
+chunk_size=104857600
+chunk_count=10
+chunk_pattern=part-%03d.bin
+proxy_list=https://ghfast.top/;https://ghproxy.cc/;DIRECT

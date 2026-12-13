@@ -1,0 +1,9 @@
+.idea/
+.DS_Store
+splitter
+exe*
+*.exe
+*.o
+*.log
+*.tmp
+*.bak
