@@ -1,7 +1,7 @@
 .idea/
 .DS_Store
 splitter
-exe*
+exe/*
 *.exe
 *.o
 *.log
